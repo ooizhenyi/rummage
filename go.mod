@@ -1,4 +1,4 @@
-module github.com/ooizhenyi/GoLangCLI
+module github.com/ooizhenyi/rummage
 
 go 1.24.0
 

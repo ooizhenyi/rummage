@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/ooizhenyi/GoLangCLI/utils"
+	"github.com/ooizhenyi/rummage/utils"
 	"github.com/spf13/cobra"
 )
 

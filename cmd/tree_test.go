@@ -7,7 +7,7 @@ import (
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
-	"github.com/ooizhenyi/GoLangCLI/cmd"
+	"github.com/ooizhenyi/rummage/cmd"
 )
 
 var _ = Describe("Tree Command", func() {

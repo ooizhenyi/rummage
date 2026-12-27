@@ -1,4 +1,4 @@
-# GoLangCLI File Manager
+# Rummage
 
 A powerful, feature-rich command-line file manager written in Go.
 
@@ -13,16 +13,23 @@ A powerful, feature-rich command-line file manager written in Go.
 
 ## Installation
 
+You need [Go](https://go.dev/dl/).
+
 ```bash
-git clone https://github.com/ooizhenyi/GoLangCLI.git
-cd GoLangCLI
-go mod tidy
-go build -o filemanager .
+go install github.com/ooizhenyi/rummage@latest
+```
+
+Or build it from source:
+
+```bash
+git clone https://github.com/ooizhenyi/rummage.git
+cd rummage
+go build -o rummage .
 ```
 
 ## Usage
 
-Run the tool using `./filemanager` or `go run main.go`.
+Run the tool using `rummage` or `go run main.go`.
 
 ### Basic Commands
 
@@ -41,32 +48,32 @@ Run the tool using `./filemanager` or `go run main.go`.
 #### Tree View
 Visualize the directory structure recursively.
 ```bash
-filemanager tree .
-filemanager tree . --depth 2
+rummage tree .
+rummage tree . --depth 2
 ```
 
 #### Search
 Search for files by name or content.
 ```bash
 # Search by filename
-filemanager search "config"
+rummage search "config"
 
 # Search by content
-filemanager search "TODO" --content
+rummage search "TODO" --content
 ```
 
 #### Interactive Mode
 Launch the Terminal User Interface (TUI) to browse files.
 ```bash
-filemanager interactive
+rummage interactive
 ```
 Use arrow keys to navigate, Enter to open folders, and Backspace to go up.
 
 #### File Hashing
 Verify file integrity.
 ```bash
-filemanager hash myfile.zip
-filemanager hash myfile.zip --algo md5
+rummage hash myfile.zip
+rummage hash myfile.zip --algo md5
 ```
 
 ## Development

@@ -5,7 +5,7 @@ import (
 	"os"
 
 	tea "github.com/charmbracelet/bubbletea"
-	"github.com/ooizhenyi/GoLangCLI/ui"
+	"github.com/ooizhenyi/rummage/ui"
 	"github.com/spf13/cobra"
 )
 

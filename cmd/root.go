@@ -7,7 +7,7 @@ import (
 )
 
 var RootCmd = &cobra.Command{
-	Use:   "filemanager",
+	Use:   "rummage",
 	Short: "A file management CLI application",
 	Long: `A file management CLI application that allows you to:
 - Create, move, delete, and rename folders
