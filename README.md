@@ -40,8 +40,8 @@ Run the tool using `rummage` or `go run main.go`.
 | `copyfile` | `copyfile [src] [dst]` | Copy a file |
 | `mv` | `mv [src] [dst]` | Move a file or folder |
 | `rename` | `rename [old] [new]` | Rename a file or folder |
-| `list` | `list` | List files in current directory |
-| `properties` | `properties [file]` | View file properties |
+| `ls` | `ls [folder]` | List files in a folder (current one by default) |
+| `ppt` | `ppt [folder]` | View folder properties |
 
 ### Advanced Features
 
