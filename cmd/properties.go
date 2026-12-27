@@ -13,7 +13,7 @@ import (
 var propertiesCmd = &cobra.Command{
 	Use:   "ppt [folder name]",
 	Short: "View folder properties",
-	Long:  `Display properties of a folder such as size, creation time, and permissions.`,
+	Long:  `Display properties of a folder such as size, modified time, and permissions.`,
 	Args:  cobra.ExactArgs(1),
 	RunE: func(cmd *cobra.Command, args []string) error {
 		dir, _ := cmd.Flags().GetString("dir")
@@ -55,14 +55,14 @@ var propertiesCmd = &cobra.Command{
 			return nil
 		})
 
-		fmt.Printf("Properties for folder '%s':\n", folderName)
-		fmt.Printf("  Path: %s\n", fullPath)
-		fmt.Printf("  Size: %d bytes\n", size)
-		fmt.Printf("  Created: %s\n", formatTime(info.ModTime()))
-		fmt.Printf("  Modified: %s\n", formatTime(info.ModTime()))
-		fmt.Printf("  Permissions: %s\n", info.Mode().String())
-		fmt.Printf("  Files: %d\n", fileCount-1)
-		fmt.Printf("  Subfolders: %d\n", folderCount-1)
+		out := cmd.OutOrStdout()
+		fmt.Fprintf(out, "Properties for folder '%s':\n", folderName)
+		fmt.Fprintf(out, "  Path: %s\n", fullPath)
+		fmt.Fprintf(out, "  Size: %d bytes\n", size)
+		fmt.Fprintf(out, "  Modified: %s\n", formatTime(info.ModTime()))
+		fmt.Fprintf(out, "  Permissions: %s\n", info.Mode().String())
+		fmt.Fprintf(out, "  Files: %d\n", fileCount)
+		fmt.Fprintf(out, "  Subfolders: %d\n", folderCount-1)
 
 		return nil
 	},
